@@ -11,22 +11,39 @@ Review the catalog at https://lv.binarybabel.org/catalog. The identifier for eac
 
 **Create an account (or login) at https://ifttt.com**
 
+![](https://raw.githubusercontent.com/wiki/binarybabel/latestver/img/IFTTT-1.png)
+
 **Click the `New Applet` button**
+
+![](https://raw.githubusercontent.com/wiki/binarybabel/latestver/img/IFTTT-3.png)
 
 **Click the `+this` link text**
 
+![](https://raw.githubusercontent.com/wiki/binarybabel/latestver/img/IFTTT-4.png)
+
 **Select the `Feed` service**
+
+![](https://raw.githubusercontent.com/wiki/binarybabel/latestver/img/IFTTT-5.png)
 
 **Select the `New feed items matches` trigger**
 
+![](https://raw.githubusercontent.com/wiki/binarybabel/latestver/img/IFTTT-6.png)
+
 **Use the catalog identifier for the `Keyword`**
 
+![](https://raw.githubusercontent.com/wiki/binarybabel/latestver/img/IFTTT-KEY.png)
+
 **Use the following url for the `Feed`**
+
 ```
 https://lv.binarybabel.org/log.rss
 ```
 
+![](https://raw.githubusercontent.com/wiki/binarybabel/latestver/img/IFTTT-URL.png)
+
 **Create the trigger and customize action**
+
+![](https://raw.githubusercontent.com/wiki/binarybabel/latestver/img/IFTTT-8.png)
 
 * Select your desired `+that` action.
 * There may be customizable output fields depending on the type...
